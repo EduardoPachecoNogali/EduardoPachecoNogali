@@ -18,7 +18,7 @@
 const eduardo = {
   role:     "Full Stack Developer",
   focus:    ["Web Development", "APIs", "Automation", "Bots"],
-  mindset:  "Always learning, always building",
+  mindset:  "Keep Grinding",
   status:   "Open to new challenges 🚀",
 };
 ```
