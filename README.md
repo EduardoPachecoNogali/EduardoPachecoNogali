@@ -96,7 +96,7 @@ alt="GitHub Streak Stats"
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo%20Pacheco-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardopacheco)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo%20Pacheco-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-pacheco-666193335/)
 
 </div>
 
